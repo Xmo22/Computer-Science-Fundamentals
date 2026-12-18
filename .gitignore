@@ -29,3 +29,8 @@ obj/
 .vscode/
 .idea/
 **/.idea/
+
+AGENTS.md
+PROGRESS.md
+ROADMAP.md
+REPOSITORY_AUDIT.md
