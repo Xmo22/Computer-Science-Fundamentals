@@ -1,7 +1,7 @@
 # C++ Fundamentals Course
 
-Documenting core programming concepts and fundamentals using C++ language .
+C++ examples and assignments from the Elzero fundamentals course.
 
 ## Contents
 - `Tutorial/` — Notes and code examples covering key programming concepts and fundamentals.
-- `Tasks/` — Problem-solving tasks based on concepts from `elzero.org`.
+- `Tasks/` — Assignments organized by week (Weeks 1–8) based on concepts from `elzero.org`.

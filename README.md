@@ -1,33 +1,15 @@
-# My Computer Science Mastering Basics Journey
+# Computer Science Fundamentals
 
-Welcome to my repository! This repo documents my structured journey in mastering Computer Science fundamentals and building strong problem-solving skills.
+This repository contains C++ exercises, a console application and programming contest solutions.
 
----
+## Repository guide
 
-## ✅ Completed Milestones
+- [C++ fundamentals](Elzero%20c%2B%2B%20fundamentals%20course/README.md) — Course examples and eight weeks of assignments covering control flow, arrays, strings and functions.
+- [Bank Management System](Bank%20System%20OOP%20project%20in%20c%2B%2B/1.Bank%20System/README.md) — A C++ console project that uses classes, inheritance and file handling to manage clients, employees and account transactions.
+- [Problem solving](Problem%20Solving/README.md) — Codeforces Assiut University training, starting with Sheet 01 on data types and conditions.
 
-### 1. C++ Fundamentals & Practice
-- Learned core programming concepts using C++ (variables, control flow, arrays, strings, functions, pointers, and memory basics).
-- Solved hands-on assignments and practice problems covering every core concept.
+## Planned topics
 
-### 2. Object-Oriented Programming (OOP)
-- Mastered OOP principles (Encapsulation, Inheritance, Polymorphism, and Abstraction).
-- **Featured Project — Bank Management System:** Built a console-based banking system applying OOP concepts, data validation, account-to-account transfers, and file handling.
+Data structure implementations and analysis of time and space complexity.
 
----
-
-## 🚀 Current Focus
-
-### 3. Data Structures
-- Currently implementing core data structures Concepts from scratch and analyzing their time and space complexity.
-
-### 4. Problem Solving
-- Continuously solving algorithmic problems from various platforms to sharpen analytical and logical thinking.
-
-### 5. Continuous Updates
-- This repository is actively maintained and updated as new topics, implementations, and projects are completed.
-
----
-
-*Created by **Mohamed Emad** — October 20, 2026*  
-*Last Updated — December 12, 2026*
+*Created by Mohamed Emad — October 20, 2026*
