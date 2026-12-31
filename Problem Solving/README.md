@@ -1,6 +1,6 @@
 # Problem Solving
 
-This part of my [Computer Science Fundamentals journey](../README.md) is where I put programming concepts into practice. I’m starting with the Assiut University training sheets on Codeforces, then using the contests to practice choosing an approach across different topics.
+This section of [Computer Science Fundamentals](../README.md) contains standalone C++ solutions organized by platform and training sheet.
 
 ## Browse by platform
 
@@ -8,14 +8,17 @@ This part of my [Computer Science Fundamentals journey](../README.md) is where I
 | --- | --- | --- |
 | Codeforces | [Assiut University Training — Newcomers](./Codeforces/Assiut%20Newcomers/) | Sheet 01 — Data Types and Conditions |
 
-## Weekly progress
+## Solution index
 
-**Current focus** — Codeforces · Assiut Sheet 01 · Data Types & Conditions
+The [Assiut progress tracker](./Codeforces/Assiut%20Newcomers/#progress-tracker) counts accepted problems. The [Sheet 01 index](./Codeforces/Assiut%20Newcomers/#sheet-01-solutions) pairs each problem statement with its source file.
 
-Each Thursday, I review what I solved and choose what to practice next. The [Assiut progress tracker](./Codeforces/Assiut%20Newcomers/#progress-tracker) lists confirmed results by sheet and contest.
+## Run a solution
 
-## Reading a solution
+Each file has its own `main` function. From the Sheet 01 directory, compile one file at a time with a C++17 compiler.
 
-Each platform has its own folder, with related problems grouped by collection. Within a set, each C++ file contains one solution. The collection README links each solution to its original statement.
+```sh
+c++ -std=c++17 -Wall -Wextra -Wpedantic comparison.cpp -o comparison
+printf '5 > 4\n' | ./comparison
+```
 
-I aim to solve each problem independently, check boundary cases against the constraints, and reason about time and space complexity. When a hint or editorial helps me get unstuck, I’ll note it in the source file and revisit the problem later.
+The program prints `Right`.
